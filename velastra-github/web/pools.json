@@ -1,0 +1,272 @@
+[
+ {
+  "address": "0x9f73888fb725a3409548bc8d2e42365ac063e148",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061",
+   "symbol": "USDC",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+   "symbol": "WOKB",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0xe3be6a0137f1b0602fc1a4841686f43b340a5082",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+   "symbol": "USD₮0",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+   "symbol": "WOKB",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0xbb9a35f790ea6ea9763b99e885f33bcf95860d40",
+  "fee": 100,
+  "tickSpacing": 1,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061",
+   "symbol": "USDC",
+   "decimals": 6
+  }
+ },
+ {
+  "address": "0x5d7e3ad08b0c52e460787677b0632cd024df437c",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+   "symbol": "WOKB",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0x6e18cebfb9c5bbcf127b97a6dab026e941fff6d5",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xE7B000003A45145decf8a28FC755aD5eC5EA025A",
+   "symbol": "xETH",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0x535aabfaf9a6fbc1a04317b98885706dc6bf1650",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0x8e2eeD8b8B5E13Ea7BF38e50d7821d2C57309072",
+   "symbol": "wSPCXx",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0xeeeb3c1f61dc3070c675c2670a3f2188a060012d",
+  "fee": 100,
+  "tickSpacing": 1,
+  "token0": {
+   "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+   "symbol": "USD₮0",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061",
+   "symbol": "USDC",
+   "decimals": 6
+  }
+ },
+ {
+  "address": "0x2bd90724ffc80ba22ec7af8cfd2b4b51ff395b04",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4C1AE29c159838fC1b224636E28E086EB69101f7",
+   "symbol": "wQQQx",
+   "decimals": 18
+  },
+  "token1": {
+   "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061",
+   "symbol": "USDC",
+   "decimals": 6
+  }
+ },
+ {
+  "address": "0x1284d2df2bf7dac317d219d055bd16f8259e06df",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0x505000008DE8748DBd4422ff4687a4FC9bEba15b",
+   "symbol": "xSOL",
+   "decimals": 9
+  }
+ },
+ {
+  "address": "0x520f8c07a529ffb5230e76bcb8ea553d664e5b76",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f",
+   "symbol": "xBTC",
+   "decimals": 8
+  }
+ },
+ {
+  "address": "0x2a2b11730c2b6d99a58034a869dd810d7300a7b2",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xa8ddb5Cd96b5222AFe198316E9A57CAA642850D5",
+   "symbol": "wNVDAx",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0x5a87091008124f5c879844905b7f9a1cd315faf1",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0xb11134F14d5B94DB60d4599DfdC3bF1bbA2150e8",
+   "symbol": "wCRCLx",
+   "decimals": 18
+  },
+  "token1": {
+   "address": "0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f",
+   "symbol": "xBTC",
+   "decimals": 8
+  }
+ },
+ {
+  "address": "0x6a58944eed3d2074e137eb4e94b302fe4af247a6",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0xB6CEceAB302E2E4948951eE7843FC24E92933061",
+   "symbol": "USDC",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xc3FdBe3A68EE5dE461D30415a8165cf9Aefe1171",
+   "symbol": "wTSLAx",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0x091f2abeb246fc3a186457af9e3aaab3c78e6832",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0xE7E553Cd128F0011777323A0b44a7b96EA1CB540",
+   "symbol": "wSPYx",
+   "decimals": 18
+  },
+  "token1": {
+   "address": "0xf8c5308F80E459bb53d9EbE689854d9cBb2Caa6f",
+   "symbol": "wGOOGLx",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0x07c40850d14064d20eb0afdef9574675392f2c11",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0xE7E553Cd128F0011777323A0b44a7b96EA1CB540",
+   "symbol": "wSPYx",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0xc89d8b547cea7cdeaa7474e7a90b6bad01fe992f",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x41333Df9E7639188BBfca5522dC4844398Af9f9E",
+   "symbol": "wTCENTx",
+   "decimals": 18
+  },
+  "token1": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  }
+ },
+ {
+  "address": "0x568e1aae314fc7e5e624dc47a505fc857d411528",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x4ae46a509F6b1D9056937BA4500cb143933D2dc8",
+   "symbol": "USDG",
+   "decimals": 6
+  },
+  "token1": {
+   "address": "0x6c6494Fd9962eB98B94ffA48F6679058F820700e",
+   "symbol": "PAXGy",
+   "decimals": 18
+  }
+ },
+ {
+  "address": "0xe08a6b107981d8a94ee9cea32dd297aef2d810e8",
+  "fee": 500,
+  "tickSpacing": 10,
+  "token0": {
+   "address": "0x30987adF0B11dc698438a99BA04ec3a1AB2c7EaB",
+   "symbol": "wMSTRx",
+   "decimals": 18
+  },
+  "token1": {
+   "address": "0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f",
+   "symbol": "xBTC",
+   "decimals": 8
+  }
+ }
+]

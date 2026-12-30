@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deploy Velastra</title><link rel="stylesheet" href="./deploy.css">
+</head>
+<body>
+<main>
+  <h1>Deploy Velastra to X Layer</h1>
+  <p>This creates the real contract. It can't be edited or removed afterwards, and it hasn't been independently audited. It has no owner, no fee and no settings, so nobody can change it, pause it or take from it, including you. Your wallet will ask you to confirm once.</p>
+  <button id="connect">Connect wallet</button>
+  <form id="form" hidden>
+    <dl><dt>Your wallet</dt><dd id="who"></dd><dt>Balance</dt><dd id="balance"></dd></dl>
+    <p id="cost"></p>
+    <button id="go">Estimate the network fee</button>
+  </form>
+  <p id="status" role="status"></p>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
